@@ -27,6 +27,17 @@ This dataset contains information about Netflix movies and TV shows including ti
 
 ---
 
+## 📊 Key Metrics
+
+- Total Titles: ~8800+  
+- Movies: ~69.6%  
+- TV Shows: ~30.4%  
+- Top Country: United States  
+- Second Largest Market: India  
+- Most Common Genre: International Movies  
+
+---
+
 ## 📂 Project Structure
 
 ```
@@ -47,6 +58,66 @@ netflix-EDA/
 ├── README.md
 └── requirements.txt
 ```
+
+---
+
+## ▶️ How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/SpikerNiKS/netflix-EDA.git
+cd netflix-EDA
+```
+
+---
+
+### 2. Create Virtual Environment (Recommended)
+
+**For Windows:**
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**For Mac/Linux:**
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+---
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+---
+
+### 5. Run the Analysis
+
+* Open: `notebooks/netflix_eda.ipynb`
+* Run all cells step-by-step to reproduce the analysis
+
+---
+
+## 📌 Notes
+
+* Ensure Python 3.8+ is installed
+* Dataset is already included in the `data/` folder
+* All generated visualizations will be saved in the `images/` directory
 
 ---
 
@@ -115,6 +186,17 @@ Netflix's content strategy shows:
 * Heavy investment in **international and diverse content**
 * Dominance of **movies over TV shows**
 * Focus on **widely appealing genres like Drama and Comedy**
+
+---
+
+## 🧠 Skills Demonstrated
+
+- Data Cleaning & Preprocessing  
+- Exploratory Data Analysis (EDA)  
+- Data Visualization  
+- Feature Engineering  
+- Business Insight Generation  
+- Storytelling with Data  
 
 ---
 
